@@ -1,0 +1,33 @@
+{
+  "name": "practice",
+  "version": "1.0.0",
+  "description": "learing the react",
+  "keywords": [
+    "react",
+    "learn",
+    "js"
+  ],
+  "homepage": "https://github.com/korikana037/react-first-app#readme",
+  "bugs": {
+    "url": "https://github.com/korikana037/react-first-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/korikana037/react-first-app.git"
+  },
+  "license": "ISC",
+  "author": "sandeep",
+  "type": "module",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  }
+}
